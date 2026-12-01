@@ -1,0 +1,57 @@
+{
+  "name": "@bswy-shuchi/dsh-skills-manager",
+  "version": "1.0.0",
+  "description": "Skills page for the DSH sidebar: every discovered skill grouped by source, with its invocation state as a switch written straight back to SKILL.md. · 在 DSH 左侧栏管理技能：按来源列出全部技能，直接在 SKILL.md 上开关模型/用户调用。",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bswy-shuchi/dsh-skills-manager.git"
+  },
+  "homepage": "https://github.com/Bswy-shuchi/dsh-skills-manager#readme",
+  "bugs": {
+    "url": "https://github.com/Bswy-shuchi/dsh-skills-manager/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "skills",
+    "skill-manager",
+    "sidebar"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "icon.png"
+  ],
+  "scripts": {
+    "test": "node tests/frontmatter.test.mjs && node tests/host-routes.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}
