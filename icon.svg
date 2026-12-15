@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#f3f1ec"/>
-  <g fill="none" stroke="#8d7b64" stroke-width="3" stroke-linejoin="round">
-    <rect x="27" y="13" width="24" height="18" rx="4"/>
-    <rect x="17" y="23" width="24" height="18" rx="4"/>
+  <rect width="64" height="64" rx="14" fill="#F3F1EC"/>
+  <g transform="scale(3.2)" fill="none" stroke="#2F5D50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 8.30 4.60 C 7.55 3.35 6.50 2.90 5.40 2.90 C 3.55 2.90 2.45 4.05 2.45 5.65 C 2.45 7.15 3.55 7.95 5.40 8.60 C 7.50 9.35 8.60 10.25 8.60 11.95 C 8.60 13.75 7.15 15.70 5.15 15.70 C 3.85 15.70 2.75 15.10 2.15 14.20"/>
+    <path d="M 12.15 2.90 L 12.15 15.70"/>
+    <path d="M 12.15 9.30 L 18.05 2.90"/>
+    <path d="M 12.15 9.30 L 18.05 15.70"/>
   </g>
-  <rect x="10" y="33" width="30" height="22" rx="5" fill="#2f5d50"/>
-  <path d="M16 40h13M16 46h9" stroke="#f3f1ec" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="48" cy="47" r="5" fill="#2f5d50"/>
 </svg>
