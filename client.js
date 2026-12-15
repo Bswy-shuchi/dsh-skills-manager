@@ -251,26 +251,32 @@ window.__ModuleLoader__.load({
       return payload
     }
 
-    /** Sidebar glyph: two offset cards, the same subject as the bundle icon. */
+    /**
+     * Sidebar glyph: a geometric "SK" wordmark (Linear-style monoline, path-only
+     * so it stays crisp at 16px and needs no font). Geometry lives in DESIGN.md.
+     */
     function SkillPanelIcon({ size = 16 }) {
       return h(
         'svg',
         {
           width: size,
           height: size,
-          viewBox: '0 0 16 16',
+          viewBox: '0 0 20 20',
           fill: 'none',
           stroke: 'currentColor',
-          strokeWidth: 1.3,
+          strokeWidth: 2,
           strokeLinecap: 'round',
           strokeLinejoin: 'round',
           'aria-hidden': 'true',
           focusable: 'false',
           style: { display: 'block' },
         },
-        h('rect', { x: 5.6, y: 2.4, width: 7.9, height: 5.9, rx: 1.5, opacity: 0.45 }),
-        h('rect', { x: 2.5, y: 6.6, width: 7.9, height: 5.9, rx: 1.5 }),
-        h('path', { d: 'M4.8 9.6h3.3' }),
+        h('path', {
+          d: 'M 8.30 4.60 C 7.55 3.35 6.50 2.90 5.40 2.90 C 3.55 2.90 2.45 4.05 2.45 5.65 C 2.45 7.15 3.55 7.95 5.40 8.60 C 7.50 9.35 8.60 10.25 8.60 11.95 C 8.60 13.75 7.15 15.70 5.15 15.70 C 3.85 15.70 2.75 15.10 2.15 14.20',
+        }),
+        h('path', { d: 'M 12.15 2.90 L 12.15 15.70' }),
+        h('path', { d: 'M 12.15 9.30 L 18.05 2.90' }),
+        h('path', { d: 'M 12.15 9.30 L 18.05 15.70' }),
       )
     }
 
